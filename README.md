@@ -25,6 +25,14 @@ The vault stays coherent. You keep building.
 
 ---
 
+## How it works in one picture
+
+Agents propose, you tick, the next run applies. That is the whole contract.
+
+<p align="center"><img src="docs/img/palazzo-loop.svg" alt="The loop: an agent scans and proposes, you tick the boxes, the next run applies only what you ticked" width="900"></p>
+
+---
+
 ## Install
 
 ```bash
@@ -41,6 +49,8 @@ No cloud. No account. The agents run locally via Claude Code
 against your own vault.
 
 > First run: `claude /orchestrate status` — Enzo will introduce the building.
+
+<p align="center"><img src="docs/img/palazzo-install.svg" alt="Install in three steps: run install.sh, schedule with launchd or cron, first run with /orchestrate status" width="900"></p>
 
 ---
 
@@ -70,9 +80,13 @@ and a stopping condition. None of them touch `soul.md`.
 
 ---
 
+<p align="center"><img src="docs/img/palazzo-note.svg" alt="What happens to a note: it arrives in the inbox, Sofia triages, you decide, it is promoted to Topics, then mapped and logged" width="900"></p>
+
 ## The Building
 
 18 agents. Organized by shift.
+
+<p align="center"><img src="docs/img/palazzo-day.svg" alt="A day in the building: shift times on a 24 hour line and the weekly observers" width="900"></p>
 
 ### Ground floor — doorman
 
@@ -133,6 +147,8 @@ Full specs, scopes, and known limitations: [AGENTS.md](./AGENTS.md)
 ---
 
 ## Architecture
+
+<p align="center"><img src="docs/img/palazzo-scope.svg" alt="Who writes where: each agent has a small write scope inside the vault" width="900"></p>
 
 ```
 Your Obsidian vault
