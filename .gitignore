@@ -1,0 +1,37 @@
+PRIVATE_EXCLUDED/
+.DS_Store
+.obsidian/workspace.json
+*.state.json
+
+# Node / pnpm
+node_modules/
+.pnpm-store/
+*.tsbuildinfo
+
+# Build outputs
+showcase/dist/
+dist/
+build/
+
+# Env / Secrets
+.env*
+!.env.example
+
+# OS / IDE
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Claude local
+.claude/local/
+
+# Test artifacts
+coverage/
+
+# Internal dev plans (personal paths, not for public consumption)
+docs/superpowers/plans/
+
+# Scratch
+**/tmp/
+**/.cache/

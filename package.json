@@ -1,0 +1,28 @@
+{
+  "name": "palazzo",
+  "version": "1.0.0",
+  "private": false,
+  "description": "An open framework of 18 autonomous agents for AI-native knowledge work in Obsidian",
+  "type": "module",
+  "scripts": {
+    "validate-frontmatter": "tsx scripts/validate-frontmatter.ts",
+    "gen-skills-html": "tsx scripts/gen-skills-html.ts",
+    "gen-framework-index": "tsx scripts/gen-framework-index.ts",
+    "build-showcase": "pnpm gen-skills-html && pnpm gen-framework-index",
+    "serve": "tsx scripts/serve.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "gray-matter": "^4.0.3",
+    "marked": "^14.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0",
+    "vitest": "^2.0.0"
+  },
+  "engines": {
+    "node": ">=20",
+    "pnpm": ">=9"
+  }
+}
